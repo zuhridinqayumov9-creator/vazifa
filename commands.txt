@@ -9,3 +9,6 @@ git commit -m "O'zgarish haqida izoh"
 
 - O'zgarishlar tarixini ko'rish uchun
 git log
+
+- O'zgarishlar tarixini qisqacha ko'rish uchun
+git log --oneline
