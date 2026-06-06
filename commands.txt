@@ -1,8 +1,11 @@
-# Biz turgan shoxni nomini "main" ga o'zgartirish
-# git branch -M main
+- Biz turgan shoxni nomini "main" ga o'zgartirish
+git branch -M main
 
-# Biron faylni kuzatib boriladigan fayllar qatoriga qo'shish uchun
-# git add <FAYL_NOMI>
+- Biron faylni kuzatib boriladigan fayllar qatoriga qo'shish uchun
+git add <FAYL_NOMI>
 
-# O'zgarishlarni saqlash uchun
-# git commit -m "O'zgarish haqida izoh"
+- O'zgarishlarni saqlash uchun
+git commit -m "O'zgarish haqida izoh"
+
+- O'zgarishlar tarixini ko'rish uchun
+git log
