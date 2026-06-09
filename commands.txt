@@ -12,3 +12,5 @@ git log
 
 - O'zgarishlar tarixini qisqacha ko'rish uchun
 git log --oneline
+
+- 
