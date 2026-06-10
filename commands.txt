@@ -13,4 +13,10 @@ git log
 - O'zgarishlar tarixini qisqacha ko'rish uchun
 git log --oneline
 
-- 
+- Loyihani oxirgi versiyasiga qaytib olish
+git switch -
+git switch master
+git checkout master
+
+- Qaysi shoxda yoki qaysi versiyada ekanimizni ko'rish
+git branch
