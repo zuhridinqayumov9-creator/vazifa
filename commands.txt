@@ -20,3 +20,6 @@ git checkout master
 
 - Qaysi shoxda yoki qaysi versiyada ekanimizni ko'rish
 git branch
+
+- Yangi shox yaratish uchun 
+git branch <shox_nomi>
