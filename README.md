@@ -1,0 +1,1 @@
+-e "Login haqida\nFoydalanuvchi kirishi\nParolni kiritish" 
